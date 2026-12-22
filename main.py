@@ -1,4 +1,7 @@
-"""Write the one-line pajama-day excuse to /output/entry.txt."""
+"""Write the one-line pajama-day excuse to /output/entry.txt.
+
+Gate: exactly one line, 1-200 characters. ENTRY is 129 characters.
+"""
 
 import os
 
